@@ -6,9 +6,9 @@ body {
 }
 
 .box {
-  height:100px;
+  height:125px;
   text-align: center;
-  margin:10px;
+  margin:4px;
   padding:15px;
   border: 1px solid black;
   border-radius: 40px;

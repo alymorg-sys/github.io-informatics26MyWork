@@ -81,34 +81,3 @@ h2 {
     border-radius: 1rem;
   }
 }
-
-
-.col5 {
-  background-color: #f25c54;
-}
-
-.col6 {
-  background-color: #993955;
-}
-
-.col7 {
-  background-color: #AE76A6;
-  height: 200px;
-}
-
-.col8 {
-  background-color: #A3C3D9;
-  height: 200px;
-  text-align: left;
-}
-
-.col9 {
-  background-color: #CCD6EB;
-  height: 270px;
-  text-align: left;
-}
-
-.col10 {
-  background-color: #E9ECF5;
-  height: 50px;
-}

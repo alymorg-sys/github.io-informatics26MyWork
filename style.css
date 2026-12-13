@@ -17,13 +17,19 @@ body {
   
 }
 
-.artwork {
-  display: block;
-  width: 100%;
-  max-width: 640px;
-  height: 480;
-  margin: 1.5rem auto 0;
-  border: 0;
+.box {
+  box-sizing: border-box;
+  width: min(90%, 900px);
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  .artwork {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: 480;
+    margin: 1.5rem auto 0;
+    border: 0;
+  }
 }
 
 .col1 {

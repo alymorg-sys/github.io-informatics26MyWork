@@ -17,6 +17,15 @@ body {
   
 }
 
+.artwork {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: 480;
+  margin: 1.5rem auto 0;
+  border: 0;
+}
+
 .col1 {
   background-color: #E6C6E0;
 }
